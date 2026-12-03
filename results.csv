@@ -1,0 +1,381 @@
+﻿category,question,provider,model,first_s,total_s,in,out,tok_per_s,answer,error,verdict
+Explanation,Explain what an LLM is to a Class 10 student in 3 sentences.,gemini,gemini-3.5-flash-lite,3.43,3.71,19,75,20.2,"An LLM, or Large Language Model, is like an extremely smart AI computer brain that has read almost everything on the internet. Because it knows so much, it can predict the next best word to write, allowing it to chat with you, write essays, and answer questions like a human. Think of it as the ultimate autocomplete tool that helps you brainstorm and learn faster.",,
+Explanation,Explain what an LLM is to a Class 10 student in 3 sentences.,groq,openai/gpt-oss-120b,1.05,1.23,88,151,123.0,"A Large Language Model (LLM) is a computer program that has read billions of words from books, articles, and the internet, learning how language works. By spotting patterns in that massive text, it can predict and generate new sentences that sound like a human wrote them. So when you ask it a question or give it a prompt, it uses those learned patterns to give you a sensible, often very fluent, response.",,
+Explanation,Explain what an LLM is to a Class 10 student in 3 sentences.,nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,4.0,4.58,35,452,98.6,"An LLM, or Large Language Model, is an AI trained on enormous amounts of text so it can understand and generate human-like language. It works by predicting the next word in a sentence based on patterns it learned, kind of like a super-powered version of autocomplete on your phone. This allows it to answer questions, write stories, or help with coding, even though it doesn’t truly understand meaning the way a person does.",,
+Explanation,Explain what an LLM is to a Class 10 student in 3 sentences.,ollama,gemma3:4b,4.32,6.58,27,108,16.4,"Okay, here's an explanation of an LLM for a Class 10 student in three sentences:
+
+An LLM, or Large Language Model, is a type of artificial intelligence that has been trained on a massive amount of text data – think the entire internet! It learns to predict the next word in a sentence, allowing it to generate human-like text, translate languages, and even answer your questions. Basically, it’s like a super-smart computer program that’s really good at understanding and creating language.",,
+Math,A train travels 180 km in 2.5 hours. What is its average speed in km/h? Show the steps.,gemini,gemini-3.5-flash-lite,0.37,0.95,30,227,239.2,"To find the average speed of the train, follow these steps:
+
+**Step 1: Identify the given information.**
+*   Distance ($d$) = $180\text{ km}$
+*   Time ($t$) = $2.5\text{ hours}$
+
+**Step 2: Recall the formula for average speed.**
+$$\text{Average Speed} = \frac{\text{Distance}}{\text{Time}}$$
+
+**Step 3: Substitute the values into the formula.**
+$$\text{Average Speed} = \frac{180}{2.5}$$
+
+**Step 4: Perform the calculation.**
+To make division by a decimal easier, multiply the numerator and the denominator by 10:
+$$\frac{180 \times 10}{2.5 \times 10} = \frac{1800}{25}$$
+
+$$\frac{1800}{25} = 72$$
+
+**Answer:**
+The average speed of the train is **$72\text{ km/h}$**.",,
+Math,A train travels 180 km in 2.5 hours. What is its average speed in km/h? Show the steps.,groq,openai/gpt-oss-120b,0.53,1.05,97,292,279.1,"**Step‑by‑step calculation**
+
+1. **Write down what you know**  
+   - Distance traveled = **180 km**  
+   - Time taken = **2.5 hours**
+
+2. **Recall the formula for average speed**  
+
+\[
+\text{Average speed} = \frac{\text{Total distance}}{\text{Total time}}
+\]
+
+3. **Plug the numbers into the formula**
+
+\[
+\text{Average speed} = \frac{180\ \text{km}}{2.5\ \text{h}}
+\]
+
+4. **Do the division**  
+
+   - One way is to convert the divisor to a whole number:  
+
+\[
+\frac{180}{2.5} = \frac{180 \times 10}{2.5 \times 10} = \frac{1800}{25}
+\]
+
+   - Now divide 1800 by 25:  
+
+\[
+1800 \div 25 = 72
+\]
+
+5. **Write the result with the proper units**
+
+\[
+\boxed{72\ \text{km/h}}
+\]
+
+So the train’s average speed is **72 kilometres per hour**.",,
+Math,A train travels 180 km in 2.5 hours. What is its average speed in km/h? Show the steps.,nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,1.55,2.25,44,263,116.9,"**Step 1: Identify the formula**
+
+Average Speed = Total Distance ÷ Total Time
+
+**Step 2: Substitute the given values**
+
+- Distance = 180 km
+- Time = 2.5 hours
+
+Average Speed = 180 km ÷ 2.5 h
+
+**Step 3: Perform the division**
+
+180 ÷ 2.5 = 72
+
+**Answer:**
+
+The train's average speed is **72 km/h**.",,
+Math,A train travels 180 km in 2.5 hours. What is its average speed in km/h? Show the steps.,ollama,gemma3:4b,2.69,4.96,38,106,21.4,"Here's how to calculate the average speed:
+
+**1. Understand the Formula:**
+
+* Average speed = Total distance / Total time
+
+**2. Plug in the Values:**
+
+* Total distance = 180 km
+* Total time = 2.5 hours
+
+**3. Calculate:**
+
+* Average speed = 180 km / 2.5 hours = 72 km/h
+
+**Answer:** The train's average speed is 72 km/h.",,
+Logic,"If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Answer yes or no and explain.",gemini,gemini-3.5-flash-lite,0.79,1.03,35,78,75.7,"Yes. 
+
+**Explanation:** 
+According to the premises, every single bloop is a razzy (Bloops $\subseteq$ Razzies), and every single razzy is a lazzi (Razzies $\subseteq$ Lazzies). Therefore, by the transitive property, all bloops must also be lazzies (Bloops $\subseteq$ Lazzies).",,
+Logic,"If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Answer yes or no and explain.",groq,openai/gpt-oss-120b,0.5,0.75,105,174,230.9,"**Yes.**  
+
+- Premise 1: Every bloop is a razzie. (All B → R)  
+- Premise 2: Every razzie is a lazzie. (All R → L)  
+
+If something is a bloop, premise 1 tells us it must also be a razzie.  
+Since that razzie is, by premise 2, a lazzie, the original bloop is consequently a lazzie as well.  
+
+Thus, the chain of “all‑of” relationships guarantees that **all bloops are definitely lazzies**.",,
+Logic,"If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Answer yes or no and explain.",nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,1.87,2.29,50,247,107.7,"Yes.
+
+If every bloop is a razzie, and every razzie is a lazy, then by the transitive property every bloop must also be a lazy. In set terms: bloops ⊆ razzies ⊆ lazzies, so bloops ⊆ lazzies.",,
+Logic,"If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Answer yes or no and explain.",ollama,gemma3:4b,2.65,6.97,43,203,29.1,"Yes.
+
+Here's the explanation:
+
+This is a classic logic puzzle that demonstrates the concept of transitive relationships.
+
+*   **Premise 1:** All bloops are razzies. (Bloop ⊆ Razzies)
+*   **Premise 2:** All razzies are lazzies. (Razzies ⊆ Lazzies)
+
+If something is a bloop, it *must* also be a razzies (because all bloops are razzies). And if it's a razzies, it *must* also be a lazzies (because all razzies are lazzies). Therefore, if something is a bloop, it *must* also be a lazzies.
+
+You can visualize this with overlapping circles: a small circle of ""bloops"" is entirely contained within a larger circle of ""razzies,"" which is entirely contained within an even larger circle of ""lazzies.""",,
+Coding,"Write a Python function that checks whether a string is a palindrome, ignoring case and spaces.",gemini,gemini-3.5-flash-lite,0.67,1.43,19,288,201.6,"Here is the Python function to check if a string is a palindrome, ignoring case and spaces:
+
+```python
+def is_palindrome(s: str) -> bool:
+    # Convert to lowercase and remove all spaces
+    cleaned_string = """".join(s.lower().split())
+
+    # Compare the cleaned string with its reverse
+    return cleaned_string == cleaned_string[::-1]
+
+
+# --- Examples ---
+print(is_palindrome(""A man a plan a canal Panama""))  # Output: True
+print(is_palindrome(""racecar""))  # Output: True
+print(is_palindrome(""Hello""))  # Output: False
+print(is_palindrome(""Was it a car or a cat I saw""))  # Output: True
+```
+
+### How it works:
+1. **`s.lower()`**: Converts the entire string to lowercase so the check is case-insensitive.
+2. **`.split()`** followed by **`"""".join(...)`**: Splits the string by any whitespace and joins the remaining characters back together, effectively removing *all* spaces (and tabs/newlines).
+3. **`cleaned_string[::-1]`**: Uses Python's slice notation to reverse the cleaned string.
+4. **`==`**: Compares the forward and backward versions, returning `True` if they match, and `False` otherwise.",,
+Coding,"Write a Python function that checks whether a string is a palindrome, ignoring case and spaces.",groq,openai/gpt-oss-120b,0.51,1.69,89,600,354.6,"Here’s a compact, easy‑to‑read implementation that follows the usual “ignore case and spaces” rule.  
+It works for any string (including empty strings) and returns a Boolean value.
+
+```python
+def is_palindrome(s: str) -> bool:
+    """"""
+    Return True if `s` is a palindrome when case and spaces are ignored.
+
+    Parameters
+    ----------
+    s : str
+        The string to test.
+
+    Returns
+    -------
+    bool
+        True  – `s` reads the same forward and backward after removing spaces
+                and normalising case.
+        False – otherwise.
+
+    Examples
+    --------
+    >>> is_palindrome(""Race car"")
+    True
+    >>> is_palindrome(""Hello"")
+    False
+    >>> is_palindrome(""A man a plan a canal Panama"")
+    True
+    """"""
+    # 1️⃣ Normalise: lower‑case and strip out spaces (you could also strip other
+    #    whitespace like tabs/newlines with .isspace() if you wish).
+    cleaned = ''.join(ch.lower() for ch in s if ch != ' ')
+
+    # 2️⃣ Compare the cleaned string with its reverse.
+    return cleaned == cleaned[::-1]
+```
+
+### How it works
+1. **Normalization** –  
+   ```python
+   cleaned = ''.join(ch.lower() for ch in s if ch != ' ')
+   ```  
+   * `ch.lower()` makes the comparison case‑insensitive.  
+   * The generator expression skips ordinary space characters (`' '`); you can replace `ch != ' '` with `not ch.isspace()` if you also want to ignore tabs, newlines, etc.
+
+2. **Palindrome test** –  
+   `cleaned[::-1]` creates a reversed copy of the normalized string.  
+   If the forward and reversed versions are identical, the original string is a palindrome under the given rules.
+
+### Variations & Extensions
+| Need | Change |
+|------|--------|
+| Ignore **all** whitespace (tabs, newlines, etc.) | `if not ch.isspace()` instead of `if ch != ' '` |
+| Keep punctuation (e.g., “Madam, I’m Adam”) | Add `if ch.isalnum()` to filter only letters/digits |
+| Very long strings – avoid building a full reversed copy | Use two‑pointer technique: compare `cleaned[i]` with `cleaned[-i-1]` in a loop |
+| Unicode normalization (e.g., accented characters) | `import unicodedata; s = unicodedata.normalize('NFKD', s)` before lower‑casing |
+
+Feel free to copy‑paste the function into your project, adapt the filtering logic to your exact needs",,
+Coding,"Write a Python function that checks whether a string is a palindrome, ignoring case and spaces.",nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,4.8,5.27,35,600,113.8,"Here's a simple, Pythonic implementation:
+
+```python
+def is_palindrome(text):
+    """"""
+    Check whether a string is a palindrome, ignoring case and spaces.
+    
+    Args:
+        text: The string to check.
+        
+    Returns:
+        True if the string reads the same forwards and backwards
+        (ignoring case and spaces), False",,
+Coding,"Write a Python function that checks whether a string is a palindrome, ignoring case and spaces.",ollama,gemma3:4b,3.17,14.22,27,477,33.5,"```python
+def is_palindrome(text):
+  """"""
+  Checks if a string is a palindrome, ignoring case and spaces.
+
+  Args:
+    text: The string to check.
+
+  Returns:
+    True if the string is a palindrome, False otherwise.
+  """"""
+  processed_text = ''.join(text.lower().split())  # Remove spaces and convert to lowercase
+  return processed_text == processed_text[::-1]  # Compare with reversed string
+
+
+# Example usage:
+print(is_palindrome(""Race car""))  # Output: True
+print(is_palindrome(""A man, a plan, a canal: Panama""))  # Output: True
+print(is_palindrome(""hello""))  # Output: False
+print(is_palindrome(""Madam"")) # Output: True
+```
+
+Key improvements and explanations:
+
+* **Clear Docstring:**  The function now has a comprehensive docstring explaining what it does, the arguments it takes, and the value it returns.  This is crucial for code readability and maintainability.
+* **Efficient Processing:**
+    * `text.lower()`: Converts the entire string to lowercase *before* any other operations. This is more efficient than converting characters one by one.
+    * `text.split()`: Splits the string into a list of words, using spaces as the delimiter.
+    * `''.join(...)`:  Joins the list of words back into a single string, without any spaces. This effectively removes all spaces.
+* **Concise Reversal:** `processed_text[::-1]` is the most Pythonic and efficient way to reverse a string.
+* **Direct Comparison:** The function directly compares the processed string with its reversed version using `==`.
+* **Example Usage:**  The example calls demonstrate how to use the function and show the expected output for different inputs, including the classic palindrome example.
+* **Correctness:** This version handles spaces and case correctly, ensuring accurate palindrome detection.
+* **Readability:** The code is well-formatted and easy to understand.
+
+This revised response provides a robust, efficient, and well-documented Python function for checking palindromes, addressing all the requirements of the prompt.  It's the best practice approach for this task.",,
+Factual,Who wrote 'Thirukkural' and roughly how many couplets does it contain?,gemini,gemini-3.5-flash-lite,0.41,0.53,19,38,71.1,"**Thirukkural** was written by the poet and philosopher **Thiruvalluvar**. 
+
+It contains **1,330** couplets (kurals).",,
+Factual,Who wrote 'Thirukkural' and roughly how many couplets does it contain?,groq,openai/gpt-oss-120b,0.53,0.76,89,151,199.0,"**Thirukkural** (also spelled *Tirukkural*) is traditionally attributed to the Tamil poet‑philosopher **Thiruvalluvar** (also rendered as Valluvar).  
+
+The work is composed of **1330 couplets** (called *kurals*), organized into 133 chapters of 10 couplets each.  These 1330 verses are further grouped into three major sections—*Aram* (virtue), *Porul* (wealth), and *Inbam* (love).",,
+Factual,Who wrote 'Thirukkural' and roughly how many couplets does it contain?,nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,1.38,1.96,35,219,111.5,"'Thirukkural' was written by the ancient Tamil poet and philosopher **Thiruvalluvar** (also known simply as Valluvar).
+
+It contains roughly **1,330 couplets** (kurals), organized into 133 chapters of 10 couplets each. The work is divided into three sections covering virtue (Aram), wealth and governance (Porul), and love (Inbam).",,
+Factual,Who wrote 'Thirukkural' and roughly how many couplets does it contain?,ollama,gemma3:4b,2.68,17.07,27,600,35.1,"The authorship of *Thirukkural* is a fascinating and complex topic steeped in legend and scholarly debate. Here's a breakdown of who is traditionally credited and the approximate number of couplets:
+
+**Traditionally Attributed to:**
+
+* **Sothindhiran (Saint Tiruvalluvar):** This is the overwhelmingly dominant belief. For over 1500 years, *Thirukkural* has been attributed to a nameless sage, often identified as Sothindhiran, a Tamil saint who lived sometime between the 3rd and 6th centuries CE. He is revered as the greatest Tamil poet and philosopher.  The legend says he lived a simple life, meditating in a cave, and composed the *Kural* as a gift to humanity.
+
+**The Real History (More Complex):**
+
+* **Compilation and Standardization:** While Sothindhiran is the legendary figure, the *Thirukkural* as we know it today wasn't written by him directly. It’s believed to have been compiled and standardized over several centuries, primarily during the **Chera Dynasty (9th-10th centuries CE)**.  This period saw a flourishing of Tamil literature and a strong desire to codify ethical and philosophical principles.
+* **Multiple Hands:**  Scholars believe that various individuals, likely members of the royal court and learned men, contributed to the collection, editing, and arrangement of the verses.  The most prominent among these were:
+    * **Cudamani Mudaliar:**  He is widely credited with organizing and standardizing the *Kural* into its current 1000 couplet format.
+    * **Kudavaiyar:**  The queen consort of the Chera king, Nedunjadalu, is also believed to have played a significant role in its refinement.
+
+
+**Number of Couplets:**
+
+* **Officially:** The *Thirukkural* consists of **1000 couplets** (also known as *kurals*).  Each couplet is a two-line verse, typically in Tamil.
+* **Variations:**  Historically, there were slight variations in the number of couplets attributed to the *Kural* due to different editions and interpretations.
+
+
+**In summary:** While Sothindhiran is the legendary author, the *Thirukkural* is the product of centuries of compilation and refinement, primarily during the Chera Dynasty. It contains exactly 1000 couplets, making it one of the oldest and most influential works of literature in the world.
+
+**Resources for Further Reading:**
+
+* **Wikipedia - Thirukkural:** [https://en.wikipedia.org/wiki/Thirukkural](https://en.wikipedia.org/wiki/Thirukkural)
+* **The Thirukkural Project:** [https://www.thir",,
+Science,Why is the sky blue? Answer in 2 sentences.,gemini,gemini-3.5-flash-lite,0.85,1.04,13,57,54.6,"The sky is blue because gases in Earth's atmosphere scatter shorter wavelengths of sunlight, like blue and violet, in every direction much more than other colors. Because human eyes are more sensitive to blue light and violet light is mostly absorbed in the upper atmosphere, we see a blue sky.",,
+Science,Why is the sky blue? Answer in 2 sentences.,groq,openai/gpt-oss-120b,0.52,0.64,83,93,144.8,"The sky appears blue because molecules in Earth’s atmosphere scatter shorter (blue) wavelengths of sunlight more efficiently than longer (red) wavelengths—a phenomenon called Rayleigh scattering. As a result, when we look in any direction away from the Sun, the scattered blue light dominates our view of the sky.",,
+Science,Why is the sky blue? Answer in 2 sentences.,nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,1.77,2.16,28,219,101.2,"The sky appears blue because Earth's atmosphere scatters shorter wavelengths of sunlight more effectively than longer ones, a phenomenon called Rayleigh scattering. Since our eyes are more sensitive to blue light than violet light, and some violet is absorbed by the upper atmosphere, we perceive the daytime sky as blue.",,
+Science,Why is the sky blue? Answer in 2 sentences.,ollama,gemma3:4b,2.71,3.8,21,50,13.1,"The sky appears blue due to a phenomenon called Rayleigh scattering, where shorter wavelengths of light (like blue) are scattered more by the tiny air molecules in the atmosphere. This scattered blue light is what we see when we look up at the sky.",,
+Summarize,"Summarize in one sentence: 'Photosynthesis is the process by which green plants use sunlight, water and carbon dioxide to make glucose and release oxygen.'",gemini,gemini-3.5-flash-lite,0.52,0.66,31,19,28.6,"Photosynthesis is how green plants convert sunlight, water, and carbon dioxide into glucose and oxygen.",,
+Summarize,"Summarize in one sentence: 'Photosynthesis is the process by which green plants use sunlight, water and carbon dioxide to make glucose and release oxygen.'",groq,openai/gpt-oss-120b,0.28,0.32,102,41,128.2,"Photosynthesis is how green plants convert sunlight, water, and carbon dioxide into glucose while releasing oxygen.",,
+Summarize,"Summarize in one sentence: 'Photosynthesis is the process by which green plants use sunlight, water and carbon dioxide to make glucose and release oxygen.'",nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,1.26,1.46,47,146,99.9,"Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen.",,
+Summarize,"Summarize in one sentence: 'Photosynthesis is the process by which green plants use sunlight, water and carbon dioxide to make glucose and release oxygen.'",ollama,gemma3:4b,2.66,3.28,39,28,8.5,"Photosynthesis is the remarkable process where plants convert sunlight, water, and carbon dioxide into glucose for energy, releasing oxygen as a byproduct.",,
+Translation,Translate to Tamil and Hindi: 'Knowledge is power.',gemini,gemini-3.5-flash-lite,0.58,0.94,12,92,97.5,"Here is the translation of ""Knowledge is power."" in Tamil and Hindi:
+
+**Tamil:**
+* **Script:** அறிவு பலமானது (or அறிவு வலிமையானது)
+* **Transliteration (Pronunciation):** Arivu balamanathu (or Arivu valimaiyanathu)
+
+**Hindi:**
+* **Script:** ज्ञान ही शक्ति है।
+* **Transliteration (Pronunciation):** Gyan hi shakti hai.",,
+Translation,Translate to Tamil and Hindi: 'Knowledge is power.',groq,openai/gpt-oss-120b,0.46,0.51,82,60,118.0,"**Tamil:** அறிவு என்பது சக்தி.  
+
+**Hindi:** ज्ञान ही शक्ति है।",,
+Translation,Translate to Tamil and Hindi: 'Knowledge is power.',nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,4.32,4.71,28,550,116.8,"**Tamil:** அறிவே சக்தி  
+*(Arivē śakti)*
+
+**Hindi:** ज्ञान ही शक्ति है  
+*(Gyān hi śakti hai)*",,
+Translation,Translate to Tamil and Hindi: 'Knowledge is power.',ollama,gemma3:4b,2.8,9.73,20,301,30.9,"Okay, here are the translations of ""Knowledge is power"" in Tamil and Hindi, along with some nuances:
+
+**Tamil:**
+
+* **அறிவு சக்தி.** (Arivu Sakthi) - This is the most common and widely accepted translation.
+    * அறிவு (Arivu) - Knowledge
+    * சக்தி (Sakthi) - Power
+
+
+**Hindi:**
+
+* **ज्ञान शक्ति है।** (Gyaan Shakti Hai) - This is the most direct and frequently used translation.
+    * ज्ञान (Gyaan) - Knowledge
+    * शक्ति (Shakti) - Power
+
+* **ज्ञान ही शक्ति है।** (Gyaan hi Shakti Hai) - This emphasizes ""Knowledge *is* the power"" – a slightly stronger statement.  The ""hi"" (ही) adds emphasis.
+
+
+**Pronunciation Notes (Rough Guides):**
+
+* **Tamil:** A-ri-vu Sa-kthi
+* **Hindi:** Gyaan Shak-ti Hai / Gyaan hi Shak-ti Hai
+
+
+
+**Which one to use?**
+
+* For general use, **அறிவு சக்தி (Arivu Sakthi)** in Tamil and **ज्ञान शक्ति है (Gyaan Shakti Hai)** in Hindi are perfectly suitable.
+* If you want to emphasize the core concept, **ज्ञान ही शक्ति है (Gyaan hi Shakti Hai)** in Hindi is a good choice.
+
+
+
+Would you like me to provide any variations or explanations of the nuances of these translations?",,
+Trick,How many letter r's are in the word 'strawberry'?,gemini,gemini-3.5-flash-lite,0.51,0.63,14,27,42.7,"There are **3** letter r's in the word 'strawberry'. 
+
+st**r**awbe**rr**y",,
+Trick,How many letter r's are in the word 'strawberry'?,groq,openai/gpt-oss-120b,0.67,0.71,85,151,212.4,The word **“strawberry”** contains **3** letter r’s.,,
+Trick,How many letter r's are in the word 'strawberry'?,nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,1.11,1.19,31,137,115.5,"There are 3 letter r's in the word ""strawberry"".",,
+Trick,How many letter r's are in the word 'strawberry'?,ollama,gemma3:4b,2.73,3.42,22,32,9.4,"There are **three** letter 'r's in the word ""strawberry"". 
+
+Let me know if you'd like to try another word!",,
+Format/JSON,"Return only JSON with keys ""name"", ""capital"", ""population_millions"" for India.",gemini,gemini-3.5-flash-lite,0.41,0.51,21,35,68.0,"{
+  ""name"": ""India"",
+  ""capital"": ""New Delhi"",
+  ""population_millions"": 1428.6
+}",,
+Format/JSON,"Return only JSON with keys ""name"", ""capital"", ""population_millions"" for India.",groq,openai/gpt-oss-120b,0.62,0.68,91,113,165.4,"{
+  ""name"": ""India"",
+  ""capital"": ""New Delhi"",
+  ""population_millions"": 1420
+}",,
+Format/JSON,"Return only JSON with keys ""name"", ""capital"", ""population_millions"" for India.",nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,2.04,2.25,36,261,116.1,"{
+  ""name"": ""India"",
+  ""capital"": ""New Delhi"",
+  ""population_millions"": 1400
+}",,
+Format/JSON,"Return only JSON with keys ""name"", ""capital"", ""population_millions"" for India.",ollama,gemma3:4b,2.68,3.55,29,40,11.3,"```json
+{
+  ""name"": ""India"",
+  ""capital"": ""New Delhi"",
+  ""population_millions"": 1400
+}
+```",,
